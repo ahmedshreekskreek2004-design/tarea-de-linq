@@ -1,0 +1,14 @@
+C:\Users\ACER\Desktop\c# T\bin\Debug\net10.0\c# T.exe
+C:\Users\ACER\Desktop\c# T\bin\Debug\net10.0\c# T.deps.json
+C:\Users\ACER\Desktop\c# T\bin\Debug\net10.0\c# T.runtimeconfig.json
+C:\Users\ACER\Desktop\c# T\bin\Debug\net10.0\c# T.dll
+C:\Users\ACER\Desktop\c# T\bin\Debug\net10.0\c# T.pdb
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.AssemblyInfo.cs
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.dll
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\refint\c# T.dll
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.pdb
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\c# T.genruntimeconfig.cache
+C:\Users\ACER\Desktop\c# T\obj\Debug\net10.0\ref\c# T.dll
